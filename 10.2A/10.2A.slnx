@@ -4,5 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="../UnitTest10.2A/UnitTest10.2A.vcxproj" />
-  <Project Path="10.2A.vcxproj" />
+  <Project Path="10.2A.vcxproj" Id="79db2cc3-514b-4dbb-986f-566724a9da4e" />
 </Solution>

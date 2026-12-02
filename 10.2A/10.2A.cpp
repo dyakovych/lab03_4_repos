@@ -64,11 +64,11 @@ int main()
     (void)_setmode(_fileno(stdout), _O_U16TEXT);  // Unicode-виведення (кирилиця)
 
     int N = (int)InputNumber(U("Введіть кількість студентів N: "), 1, 1000);
-    Student* p = new Student[N];
+    Student* p = new Student[N]; // динамічний масив
     bool isSorted = false;     // чи масив фізично впорядкований
 
     wstring prizv;
-    int* I;
+    int* I
     int found, menuItem;
     do {
         wcout << endl << endl << endl;

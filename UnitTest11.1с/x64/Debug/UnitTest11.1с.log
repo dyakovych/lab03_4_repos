@@ -1,0 +1,4 @@
+﻿  UnitTest11.1с.cpp
+     Creating library C:\Users\ПАП?Ч\source\repos\11.1с\x64\Debug\UnitTest11.1с.lib and object C:\Users\ПАП?Ч\source\repos\11.1с\x64\Debug\UnitTest11.1с.exp
+LINK : warning LNK4232: name UnitTest11.1с.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest11.1с.vcxproj -> C:\Users\ПАПІЧ\source\repos\11.1с\x64\Debug\UnitTest11.1с.dll
