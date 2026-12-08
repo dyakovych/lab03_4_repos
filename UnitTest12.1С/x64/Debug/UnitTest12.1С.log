@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (UnitTest12.1С.cpp.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  UnitTest12.1С.cpp
+     Creating library C:\Users\ПАПІЧ\source\repos\12.1C\x64\Debug\UnitTest12.1С.lib and object C:\Users\ПАПІЧ\source\repos\12.1C\x64\Debug\UnitTest12.1С.exp
+LINK : warning LNK4232: name UnitTest12.1С.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest12.1С.vcxproj -> C:\Users\ПАПІЧ\source\repos\12.1C\x64\Debug\UnitTest12.1С.dll

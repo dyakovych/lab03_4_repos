@@ -11,6 +11,7 @@ namespace UnitTest
     {
     public:
         TEST_METHOD(FourEqualFound)
+
         {
             ofstream f("t1.txt");
             f << "hello world\nabc aaaa def\n";
